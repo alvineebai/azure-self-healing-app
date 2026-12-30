@@ -1,0 +1,21 @@
+# FastAPI and ASGI server
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+
+# Database
+sqlalchemy==2.0.36
+alembic==1.14.0
+psycopg[binary]==3.2.3
+
+# Configuration
+pydantic-settings==2.7.1
+
+# Authentication
+bcrypt==4.2.1
+python-jose[cryptography]==3.3.0
+python-multipart==0.0.20
+
+# Rate limiting
+slowapi==0.1.9
+
+# Pydantic is a dependency of FastAPI

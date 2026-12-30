@@ -1,0 +1,26 @@
+# IDE
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.local
+
+# Database
+*.db
+app.db
+test.db
+
+# Docker
+.docker/
+
+# Node (not used by this project)
+node_modules/
+yarn.lock
+
+# Test/coverage artifacts
+.coverage
+htmlcov/
