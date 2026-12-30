@@ -56,3 +56,5 @@ jobs:
       - name: Run tests with coverage
         working-directory: fastAPI-101
         run: pytest tests/ -v --cov=app --cov-report=term-missing
+
+    # CI workflow trigger test
